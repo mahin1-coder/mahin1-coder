@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="title desc">
+  <title id="title">PlaybookVision — basketball computer vision</title>
+  <desc id="desc">Basketball video, meet computer vision. Player tracking research prototype. Built with Python, PyTorch, and OpenCV. An original line drawing pairs a basketball court with a video frame.</desc>
+  <rect x="0.5" y="0.5" width="599" height="299" rx="16" fill="#0b111b" stroke="#283344"/>
+  <rect x="30" y="25" width="5" height="10" rx="2.5" fill="#ffad75"/>
+  <text x="45" y="35" fill="#ffad75" font-family="monospace" font-size="12" letter-spacing="2">COMPUTER VISION</text>
+  <text x="30" y="78" fill="#f5f7fb" font-family="Arial, sans-serif" font-size="32" font-weight="700">PlaybookVision</text>
+  <g fill="#b8c4d4" font-family="Arial, sans-serif" font-size="20">
+    <text x="30" y="122">Basketball video, meet computer vision.</text>
+    <text x="30" y="150">Player tracking research prototype.</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <rect x="414" y="185" width="140" height="64" rx="4" fill="#ffad75" fill-opacity="0.025" stroke="#a16f50" stroke-width="1.5"/>
+    <path d="M484 185v64m-70-46h21v28h-21m140-28h-21v28h21" stroke="#8a5e47" stroke-width="1.5"/>
+    <circle cx="484" cy="217" r="13" stroke="#8a5e47" stroke-width="1.5"/>
+    <path d="M414 191c46 0 46 52 0 52m140-52c-46 0-46 52 0 52" stroke="#543f36" stroke-width="1.5"/>
+    <path d="M402 196v-18h18m140 0h7v18m0 42v18h-18m-140 0h-7v-18" stroke="#ffad75" stroke-width="2"/>
+    <circle cx="552" cy="179" r="7" fill="#0b111b" stroke="#ffad75" stroke-width="1.5"/>
+    <path d="M545 179h14m-7-7c-4 4-4 10 0 14m0-14c4 4 4 10 0 14" stroke="#ffad75" stroke-width="1"/>
+  </g>
+  <text x="30" y="270" fill="#8191a7" font-family="Arial, sans-serif" font-size="14">Python · PyTorch · OpenCV</text>
+</svg>

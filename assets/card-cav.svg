@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="title desc">
+  <title id="title">CAV Camera — vehicle perception</title>
+  <desc id="desc">A live view into vehicle perception. Detection, tracking, and depth. Built with Python, YOLO, and OpenCV. An original camera-view illustration contains a vehicle and road geometry.</desc>
+  <rect x="0.5" y="0.5" width="599" height="299" rx="16" fill="#0b111b" stroke="#283344"/>
+  <rect x="30" y="25" width="5" height="10" rx="2.5" fill="#c2b0ff"/>
+  <text x="45" y="35" fill="#c2b0ff" font-family="monospace" font-size="12" letter-spacing="2">PERCEPTION SYSTEMS</text>
+  <text x="30" y="78" fill="#f5f7fb" font-family="Arial, sans-serif" font-size="32" font-weight="700">CAV Camera</text>
+  <g fill="#b8c4d4" font-family="Arial, sans-serif" font-size="20">
+    <text x="30" y="122">A live view into vehicle perception.</text>
+    <text x="30" y="150">Detection, tracking, and depth.</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M410 196v-13h17m123 0h17v13m0 44v13h-17m-123 0h-17v-13" stroke="#c2b0ff" stroke-width="1.5"/>
+    <path d="m459 193-37 56m91-56 41 56m-67-56v10m0 32v13" stroke="#4c456c" stroke-width="1.5"/>
+    <path d="M453 234v-13l7-16h52l8 16v13Z" fill="#c2b0ff" fill-opacity="0.045" stroke="#c2b0ff" stroke-width="1.5"/>
+    <path d="m462 210-4 10h57l-5-10Zm-9 22h13m35 0h13m-58 5v5m58-5v5" stroke="#8c7bb6" stroke-width="1.5"/>
+    <path d="M445 207v-9h12m59 0h12v9m0 29v10h-12m-59 0h-12v-10" stroke="#655686" stroke-width="1"/>
+  </g>
+  <text x="30" y="270" fill="#8191a7" font-family="Arial, sans-serif" font-size="14">Python · YOLO · OpenCV</text>
+</svg>

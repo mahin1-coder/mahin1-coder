@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="title desc">
+  <title id="title">NeuroForge AI — machine learning dashboard</title>
+  <desc id="desc">Datasets, training, and predictions. An ML dashboard with a real backend. Built with React, FastAPI, and PostgreSQL. An original schematic connects a database, a model, and an application.</desc>
+  <rect x="0.5" y="0.5" width="599" height="299" rx="16" fill="#0b111b" stroke="#283344"/>
+  <rect x="30" y="25" width="5" height="10" rx="2.5" fill="#78dfef"/>
+  <text x="45" y="35" fill="#78dfef" font-family="monospace" font-size="12" letter-spacing="2">ML APPLICATIONS</text>
+  <text x="30" y="78" fill="#f5f7fb" font-family="Arial, sans-serif" font-size="32" font-weight="700">NeuroForge AI</text>
+  <g fill="#b8c4d4" font-family="Arial, sans-serif" font-size="20">
+    <text x="30" y="122">Datasets, training, and predictions.</text>
+    <text x="30" y="150">An ML dashboard with a real backend.</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <ellipse cx="402" cy="203" rx="16" ry="7" stroke="#78dfef" stroke-width="1.5"/>
+    <path d="M386 203v31c0 9 32 9 32 0v-31m-32 15c0 9 32 9 32 0" stroke="#78dfef" stroke-width="1.5"/>
+    <path d="M428 218h23m-6-5 6 5-6 5m52 0h14m-6-5 6 5-6 5" stroke="#41606d" stroke-width="1.5"/>
+    <rect x="460" y="198" width="34" height="40" rx="5" fill="#78dfef" fill-opacity="0.045" stroke="#78dfef" stroke-width="1.5"/>
+    <path d="M470 211h14m-14 7h8m-8 7h14m-19-33v6m8-6v6m8-6v6m-16 40v6m8-6v6m8-6v6" stroke="#568c98" stroke-width="1.5"/>
+    <rect x="525" y="192" width="43" height="52" rx="5" stroke="#78dfef" stroke-width="1.5"/>
+    <path d="M525 204h43m-34 9h12v10h-12m18-10h7m-7 7h7m-25 12h25" stroke="#568c98" stroke-width="1.5"/>
+  </g>
+  <text x="30" y="270" fill="#8191a7" font-family="Arial, sans-serif" font-size="14">React · FastAPI · PostgreSQL</text>
+</svg>
