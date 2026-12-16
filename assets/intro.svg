@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="intro-title intro-desc">
+  <title id="intro-title">Hi, I'm Mahin Ahsan</title>
+  <desc id="intro-desc">A compact introduction with bright mint-to-blue lettering and an original orbital code illustration. The brief entrance animation settles into a static design.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101b29"/><stop offset="1" stop-color="#080e17"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#f2fff9"/><stop offset=".48" stop-color="#aaf3d8"/><stop offset="1" stop-color="#83cbff"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop stop-color="#54d6d1" stop-opacity=".18"/><stop offset="1" stop-color="#54d6d1" stop-opacity="0"/></radialGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="218" rx="18"/></clipPath>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif}
+      .name{animation:arrive 1.2s ease-out both}
+      .orbit{stroke-dasharray:520;animation:trace 2.5s ease-out both}
+      .cursor{animation:blink .8s step-end 4;opacity:0}
+      @keyframes arrive{from{opacity:.2;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+      @keyframes trace{from{stroke-dashoffset:520}to{stroke-dashoffset:0}}
+      @keyframes blink{0%,100%{opacity:0}50%{opacity:1}}
+      @media(prefers-reduced-motion:reduce){.name,.orbit,.cursor{animation:none}.cursor{opacity:0}}
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="220" fill="url(#background)"/>
+    <circle cx="820" cy="112" r="200" fill="url(#halo)"/>
+    <path d="M 699 0 V 220 M 739 0 V 220 M 779 0 V 220 M 819 0 V 220 M 859 0 V 220 M 899 0 V 220 M 939 0 V 220 M 699 30 H 960 M 699 70 H 960 M 699 110 H 960 M 699 150 H 960 M 699 190 H 960" stroke="#aaf3d8" stroke-opacity=".035"/>
+    <text x="44" y="62" font-size="40" font-weight="400" fill="#b9cadb">Hi, I'm</text>
+    <text x="39" y="157" font-size="90" font-weight="700" letter-spacing="-4" fill="url(#name)" class="name">Mahin Ahsan<tspan fill="#b7ff67">.</tspan></text>
+    <rect x="621" y="89" width="7" height="66" rx="2" fill="#b7ff67" class="cursor"/>
+    <path d="M 45 186 H 598" stroke="#2c4350" stroke-width="2"/>
+    <path d="M 45 186 H 120" stroke="#aaf3d8" stroke-width="3" stroke-linecap="round"/>
+    <g fill="none" stroke-width="1.3">
+      <circle cx="821" cy="111" r="73" stroke="#314b5b"/>
+      <ellipse cx="821" cy="111" rx="92" ry="38" transform="rotate(-34 821 111)" stroke="#83cbff" stroke-opacity=".8" class="orbit"/>
+      <ellipse cx="821" cy="111" rx="88" ry="40" transform="rotate(38 821 111)" stroke="#aaf3d8" stroke-opacity=".8" class="orbit"/>
+      <path d="m 802 96 -16 15 16 15 m 38 -30 16 15 -16 15 m -13 -36 -12 43" stroke="#e4fff7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <circle cx="890" cy="63" r="5" fill="#b7ff67"/>
+    <circle cx="751" cy="69" r="3" fill="#83cbff"/>
+  </g>
+  <rect x=".5" y=".5" width="959" height="219" rx="18" fill="none" stroke="#293c4b"/>
+</svg>
