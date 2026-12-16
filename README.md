@@ -1,4 +1,6 @@
-# Hi, I'm Mahin Ahsan
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mahin1-coder/mahin1-coder/main/assets/intro.svg" alt="Hi, I'm Mahin Ahsan" width="100%">
+</p>
 
 **Computer Science · AI/ML · Software & Data**  
 Minneapolis, Minnesota
@@ -39,7 +41,9 @@ I contribute to collaborative research using weather, soil, and crop-management 
 
 - **[repo2demo](https://github.com/mahin1-coder/repo2demo)** — Turns public repositories into recorded demos with isolated execution and inspectable results.
 - **[PlaybookVision](https://github.com/mahin1-coder/PlaybookVision)** — A computer-vision research prototype for basketball player tracking.
+- **[VerityDesk AI](https://github.com/mahin1-coder/supportpilot-ai)** — A customer-support copilot with source-cited drafts, risk escalation, and human approval before sending.
 - **[NeuroForge AI](https://github.com/mahin1-coder/ML-model--dashboard)** — An ML dashboard for datasets, model training, predictions, and analytics.
+- **[FlowPilot AI](https://github.com/mahin1-coder/LLM-Automation)** — A LangGraph workflow app that turns unstructured text into summaries, priorities, action items, and response drafts.
 - **[CAV Camera](https://github.com/mahin1-coder/CAV-camera)** — A vehicle-perception research dashboard for detection, tracking, and depth estimation.
 
 ## Tools I Use
