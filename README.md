@@ -1,62 +1,51 @@
-<picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/mahin1-coder/mahin1-coder/main/assets/hero-mobile.svg">
-  <img src="https://raw.githubusercontent.com/mahin1-coder/mahin1-coder/main/assets/hero.svg" alt="Mahin Ahsan — complex data, useful software. Applied AI, computer vision, and developer tools. Minneapolis, Minnesota." width="100%">
-</picture>
+# Hi, I'm Mahin Ahsan
 
-<p align="center">
-  <a href="https://mahin1-coder.github.io/About-me/"><strong>Portfolio ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/mahin-a-4292b41b1/"><strong>LinkedIn ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:mahin2.ahsan@gmail.com"><strong>Let's talk ↗</strong></a>
-</p>
+**Computer Science · AI/ML · Software & Data**  
+Minneapolis, Minnesota
 
-## A little about me
+## About Me
 
-I'm **Mahin**, a computer science researcher and developer based in **Minneapolis**. I build software around questions that interest me: what changed in a satellite image, how a model behaves on new data, and how to turn a repository into something you can actually see working.
+I'm a computer science student and researcher at the **University of Minnesota**. I work with Python, machine learning, and spatial data to build useful tools and understand real-world problems. My interests include **computer vision, data analysis, and AI-powered software**.
 
-My work spans **AI/ML research at the University of Minnesota**, geospatial analysis with the **University of Oklahoma's Center for Spatial Analysis**, and a previous engineering internship at **Abbott**. I care about useful outputs, inspectable evidence, and being clear about what a system can—and cannot—do.
+## Experience
 
-## Selected builds
+**Research Assistant — University of Minnesota**  
+Python workflows for computer vision, model evaluation, and agentic systems.
 
-<p>
-  <a href="https://github.com/mahin1-coder/repo2demo"><img src="https://raw.githubusercontent.com/mahin1-coder/mahin1-coder/main/assets/card-repo2demo.svg" width="410" alt="repo2demo — turn repositories into recorded demos with isolated execution and inspectable evidence. Python, Docker, Playwright."></a>
-  <a href="https://github.com/mahin1-coder/PlaybookVision"><img src="https://raw.githubusercontent.com/mahin1-coder/mahin1-coder/main/assets/card-playbookvision.svg" width="410" alt="PlaybookVision — a research prototype for basketball player tracking and estimated court positions. Python, PyTorch, OpenCV."></a>
-</p>
-<p>
-  <a href="https://github.com/mahin1-coder/ML-model--dashboard"><img src="https://raw.githubusercontent.com/mahin1-coder/mahin1-coder/main/assets/card-neuroforge.svg" width="410" alt="NeuroForge AI — an ML dashboard for datasets, training, predictions, and analytics. React, FastAPI, PostgreSQL."></a>
-  <a href="https://github.com/mahin1-coder/CAV-camera"><img src="https://raw.githubusercontent.com/mahin1-coder/mahin1-coder/main/assets/card-cav.svg" width="410" alt="CAV Camera — a research dashboard for detection, tracking, depth estimation, and simulated V2X messages. Python, YOLO, OpenCV."></a>
-</p>
+**Geospatial Data Analyst Intern — University of Oklahoma**  
+Spatial and remote-sensing data analysis, data-quality checks, and visualization at the Center for Spatial Analysis.
 
-**Start with [repo2demo](https://github.com/mahin1-coder/repo2demo)** for developer tooling, **[PlaybookVision](https://github.com/mahin1-coder/PlaybookVision)** for computer vision, or **[NeuroForge AI](https://github.com/mahin1-coder/ML-model--dashboard)** for backend and ML application work. Each repository has its own setup and project notes.
+**Machine Learning Research Intern — AI4Earth, University of Minnesota**  
+Data preparation, PyTorch training workflows, and crop-yield modeling.
 
-## Research, beyond the demo
+**Undergraduate Research Assistant — University of Minnesota**  
+Autonomous-vehicle perception and connected-vehicle research in the Networking, Mobile and AI Research Lab.
 
-**Tornado damage analysis**  
-Before-and-after satellite imagery, spatial alignment, candidate damage mapping, and checks for data quality and provenance. Ongoing research with Prof. Caiwen Ding and Prof. Chengbin Deng; the working repository is private.
+**Machine Learning Engineer Intern — Abbott**  
+Python, data analysis, and automation for manufacturing-engineering workflows.
 
-**[DayCent crop-yield modeling](https://github.com/dwij2212/ai_for_earth_daycent)** · Research contribution  
-Collaborative work combining weather, management, and soil data with PyTorch models. My contributions include preprocessing, training workflows, missing-target handling, and held-out evaluation.
+**IT Help Desk Assistant — Normandale Community College**  
+Hardware, software, and account troubleshooting; documentation and end-user support.
 
-## Tools I work with
+## Research
 
-| Focus | Toolkit |
-| :--- | :--- |
-| **Software & data** | Python · SQL · Bash · Pandas · NumPy · SciPy |
-| **ML & computer vision** | PyTorch · scikit-learn · OpenCV · YOLO · Rasterio |
-| **Applications** | FastAPI · REST APIs · PostgreSQL · SQLAlchemy · React |
-| **Engineering workflow** | Git · Docker · automated testing · data validation · technical documentation |
+**Spatial Analysis**  
+I use Python and machine learning to analyze satellite imagery and identify potential tornado damage. My work includes geospatial data processing, model development, validation, and visualizations that help researchers interpret results.
 
-<details>
-  <summary><strong>A few things I care about</strong></summary>
+**[DayCent Crop-Yield Modeling](https://github.com/dwij2212/ai_for_earth_daycent)**  
+I contribute to collaborative research using weather, soil, and crop-management data to predict crop yields. My work includes preprocessing, training workflows, missing-data handling, and evaluating predictions with MAE and RMSE.
 
-- **Reproducibility:** clear inputs, repeatable runs, and outputs that can be inspected.
-- **Useful evaluation:** held-out data, failure analysis, and limitations alongside results.
-- **Learning by building:** research prototypes, developer tools, and applications with a working backend.
-- **Sharing what I learn:** I founded and led the Coding Club at Normandale Community College.
+## Projects
 
-</details>
+- **[repo2demo](https://github.com/mahin1-coder/repo2demo)** — Turns public repositories into recorded demos with isolated execution and inspectable results.
+- **[PlaybookVision](https://github.com/mahin1-coder/PlaybookVision)** — A computer-vision research prototype for basketball player tracking.
+- **[NeuroForge AI](https://github.com/mahin1-coder/ML-model--dashboard)** — An ML dashboard for datasets, model training, predictions, and analytics.
+- **[CAV Camera](https://github.com/mahin1-coder/CAV-camera)** — A vehicle-perception research dashboard for detection, tracking, and depth estimation.
 
----
+## Tools I Use
 
-**Have an interesting problem in AI, data, or software?** [I'd love to hear about it.](mailto:mahin2.ahsan@gmail.com)
+**Python · SQL · Pandas · NumPy · PyTorch · scikit-learn · OpenCV · FastAPI · PostgreSQL · Git · Docker**
+
+## Let's Connect
+
+[Portfolio](https://mahin1-coder.github.io/About-me/) · [LinkedIn](https://www.linkedin.com/in/mahin-a-4292b41b1/) · [Email](mailto:mahin2.ahsan@gmail.com)
