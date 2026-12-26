@@ -9,6 +9,14 @@ Minneapolis, Minnesota
 
 I'm a computer science student and researcher at the **University of Minnesota**. I work with Python, machine learning, and spatial data to build useful tools and understand real-world problems. My interests include **computer vision, data analysis, and AI-powered software**.
 
+## Open source
+
+**[Microsoft Olive · Qwen3.5 MoE quantization](https://github.com/microsoft/Olive/pull/2834)** · Proposed fix
+
+A padded batch exposed a calibration failure when the model switched attention types. The patch captures the mask each layer needs. On tiny CPU models, layer outputs matched the original model exactly before quantization, and **184 targeted tests passed**.
+
+[Issue](https://github.com/microsoft/Olive/issues/2730) · [Code changes](https://github.com/microsoft/Olive/pull/2834/files) · [Regression tests](https://github.com/mahin1-coder/Olive/blob/5dc10cbab5dc7e1a8eeefe9f0eb4c23084132eca/test/passes/pytorch/test_gptq_moe.py#L451-L539)
+
 ## Experience
 
 **Research Assistant — University of Minnesota**  
