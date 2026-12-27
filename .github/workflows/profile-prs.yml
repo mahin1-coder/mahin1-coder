@@ -1,0 +1,39 @@
+name: Refresh Microsoft pull requests
+
+on:
+  schedule:
+    - cron: '23 6,18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: read
+  issues: read
+
+concurrency: profile-readme
+
+jobs:
+  refresh:
+    if: github.repository == 'mahin1-coder/mahin1-coder' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Check profile formatting
+        run: python3 -m unittest discover -s .github -p 'test_profile.py'
+      - name: Refresh public pull requests
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/profile_prs.py
+      - name: Publish changes to the profile
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Profile already current."
+            exit 0
+          fi
+          git diff --check -- README.md
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md
+          git commit -m 'Refresh Microsoft pull requests on profile' -- README.md
+          git push origin HEAD:main

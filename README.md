@@ -11,11 +11,27 @@ I'm a computer science student and researcher at the **University of Minnesota**
 
 ## Open source
 
-**[Microsoft Olive · Qwen3.5 MoE quantization](https://github.com/microsoft/Olive/pull/2834)** · Proposed fix
+**[Microsoft Olive · Qwen3.5 MoE quantization](https://github.com/microsoft/Olive/pull/2834)** · <!-- olive-status -->Open<!-- /olive-status -->
 
 A padded batch exposed a calibration failure when the model switched attention types. The patch captures the mask each layer needs. On tiny CPU models, layer outputs matched the original model exactly before quantization, and **184 targeted tests passed**.
 
 [Issue](https://github.com/microsoft/Olive/issues/2730) · [Code changes](https://github.com/microsoft/Olive/pull/2834/files) · [Regression tests](https://github.com/mahin1-coder/Olive/blob/5dc10cbab5dc7e1a8eeefe9f0eb4c23084132eca/test/passes/pytorch/test_gptq_moe.py#L451-L539)
+
+### More Microsoft pull requests
+
+<!-- microsoft-prs -->
+
+| Microsoft project | Change | Status |
+| --- | --- | --- |
+| [MegaDetector-Classifier #13](https://github.com/microsoft/MegaDetector-Classifier/pull/13) | Match crop labels by exact filename across Windows and Unix paths. | Open |
+| [SkillOpt #610](https://github.com/microsoft/SkillOpt/pull/610) | Bound review excerpts for repeated tasks while retaining every source session ID. | Open |
+| [lost_in_conversation #11](https://github.com/microsoft/lost_in_conversation/pull/11) | Preserve Python function headers and local imports during answer extraction. | Open |
+| [ai-agent-evals #88](https://github.com/microsoft/ai-agent-evals/pull/88) | Render evaluation reports even when the agent URL is missing. | Open |
+| [essex-toolkit #454](https://github.com/microsoft/essex-toolkit/pull/454) | Keep valid embeddings usable when the provider omits token counts. | Open |
+
+<!-- /microsoft-prs -->
+
+[View all my Microsoft pull requests](https://github.com/search?q=is%3Apr+author%3Amahin1-coder+org%3Amicrosoft&type=pullrequests)
 
 ## Experience
 
