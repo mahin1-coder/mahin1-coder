@@ -27,7 +27,7 @@ A padded batch exposed a calibration failure when the model switched attention t
 | [hummingbird #833](https://github.com/microsoft/hummingbird/pull/833) | Respect the Minkowski order when converting sklearn KNeighbors models | Draft |
 | [onnxruntime #34968](https://github.com/microsoft/onnxruntime/pull/34968) | &#91;Quantization&#93; Include the upper histogram bin in asymmetric percentile calibration | Draft |
 | [MegaDetector-Classifier #13](https://github.com/microsoft/MegaDetector-Classifier/pull/13) | Match crop labels by exact filename across Windows and Unix paths. | Open |
-| [SkillOpt #610](https://github.com/microsoft/SkillOpt/pull/610) | Bound review excerpts for repeated tasks while retaining every source session ID. | Open |
+| [SkillOpt #610](https://github.com/microsoft/SkillOpt/pull/610) | Bound review excerpts for repeated tasks while retaining every source session ID. | Merged |
 | [lost_in_conversation #11](https://github.com/microsoft/lost_in_conversation/pull/11) | Preserve Python function headers and local imports during answer extraction. | Open |
 
 <!-- /microsoft-prs -->
