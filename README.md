@@ -17,22 +17,33 @@ A padded batch exposed a calibration failure when the model switched attention t
 
 [Issue](https://github.com/microsoft/Olive/issues/2730) · [Code changes](https://github.com/microsoft/Olive/pull/2834/files) · [Regression tests](https://github.com/mahin1-coder/Olive/blob/5dc10cbab5dc7e1a8eeefe9f0eb4c23084132eca/test/passes/pytorch/test_gptq_moe.py#L451-L539)
 
-### More Microsoft pull requests
+### Other pull requests
 
 <!-- microsoft-prs -->
 
-| Microsoft project | Change | Status |
+| Project | Change | Status |
 | --- | --- | --- |
-| [TransformerCompression #190](https://github.com/microsoft/TransformerCompression/pull/190) | Preserve RMSNorm embeddings during SliceGPT normalization fusion | Open |
-| [hummingbird #833](https://github.com/microsoft/hummingbird/pull/833) | Respect the Minkowski order when converting sklearn KNeighbors models | Draft |
-| [onnxruntime #34968](https://github.com/microsoft/onnxruntime/pull/34968) | &#91;Quantization&#93; Include the upper histogram bin in asymmetric percentile calibration | Draft |
-| [MegaDetector-Classifier #13](https://github.com/microsoft/MegaDetector-Classifier/pull/13) | Match crop labels by exact filename across Windows and Unix paths. | Open |
-| [SkillOpt #610](https://github.com/microsoft/SkillOpt/pull/610) | Bound review excerpts for repeated tasks while retaining every source session ID. | Merged |
-| [lost_in_conversation #11](https://github.com/microsoft/lost_in_conversation/pull/11) | Preserve Python function headers and local imports during answer extraction. | Open |
+| [microsoft/SkillOpt #610](https://github.com/microsoft/SkillOpt/pull/610) | Bound review excerpts for repeated tasks while retaining every source session ID. | Merged |
+| [teslamotors/informed #508](https://github.com/teslamotors/informed/pull/508) | Allow variable-length arrays as initial values in TypeScript. | Draft |
+| [microsoft/SkillOpt #630](https://github.com/microsoft/SkillOpt/pull/630) | Reject duplicate answer labels before shuffling LiveMath choices. | Draft |
+| [microsoft/SkillOpt #629](https://github.com/microsoft/SkillOpt/pull/629) | Resume document question answering after a damaged result row. | Draft |
+| [microsoft/SkillOpt #628](https://github.com/microsoft/SkillOpt/pull/628) | Use a single deadline for OfficeQA search requests. | Draft |
+| [NVlabs/FoundationPose #419](https://github.com/NVlabs/FoundationPose/pull/419) | Scale camera intrinsics per frame without modifying the cached calibration. | Draft |
+| [NVlabs/RADIO #194](https://github.com/NVlabs/RADIO/pull/194) | Load partial DINOv2 LayerScale checkpoints. | Draft |
+| [microsoft/TransformerCompression #190](https://github.com/microsoft/TransformerCompression/pull/190) | Preserve RMSNorm embeddings during SliceGPT normalization fusion | Open |
+| [microsoft/hummingbird #833](https://github.com/microsoft/hummingbird/pull/833) | Respect the Minkowski order when converting sklearn KNeighbors models | Draft |
+| [ByteDance-Seed/Depth-Anything-3 #292](https://github.com/ByteDance-Seed/Depth-Anything-3/pull/292) | Align Gaussian PLY geometry with predicted metric cameras | Draft |
+| [apple/coremltools #2978](https://github.com/apple/coremltools/pull/2978) | Ignore undeclared runtime features when converting Core ML predictions to Python | Draft |
+| [bytedance/Sa2VA #174](https://github.com/bytedance/Sa2VA/pull/174) | Handle mixed data types and combine SAMTok training losses. | Draft |
+| [microsoft/onnxruntime #34968](https://github.com/microsoft/onnxruntime/pull/34968) | Include the upper histogram bin in asymmetric percentile calibration. | Open |
+| [microsoft/MegaDetector-Classifier #13](https://github.com/microsoft/MegaDetector-Classifier/pull/13) | Match crop labels by exact filename across Windows and Unix paths. | Open |
+| [microsoft/lost_in_conversation #11](https://github.com/microsoft/lost_in_conversation/pull/11) | Preserve Python function headers and local imports during answer extraction. | Open |
+| [microsoft/ai-agent-evals #88](https://github.com/microsoft/ai-agent-evals/pull/88) | Render evaluation reports even when the agent URL is missing. | Open |
+| [microsoft/essex-toolkit #454](https://github.com/microsoft/essex-toolkit/pull/454) | Keep valid embeddings usable when the provider omits token counts. | Open |
 
 <!-- /microsoft-prs -->
 
-[View all my Microsoft pull requests](https://github.com/search?q=is%3Apr+author%3Amahin1-coder+org%3Amicrosoft&type=pullrequests)
+[View my public pull requests on GitHub](https://github.com/search?q=is%3Apublic+is%3Apr+author%3Amahin1-coder+-user%3Amahin1-coder&type=pullrequests)
 
 ## Experience
 

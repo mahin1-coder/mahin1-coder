@@ -1,33 +1,38 @@
-"""Refresh the public Microsoft PRs on this profile without rewriting other sections."""
+"""Refresh the public external PRs on this profile without rewriting other sections."""
 import json
 import re
 import subprocess
 from pathlib import Path
 
 FEATURED = "https://github.com/microsoft/Olive/pull/2834"
-LIMIT = 6
 SUMMARIES = {
-    "SkillOpt/610": "Bound review excerpts for repeated tasks while retaining every source session ID.",
-    "essex-toolkit/454": "Keep valid embeddings usable when the provider omits token counts.",
-    "ai-agent-evals/88": "Render evaluation reports even when the agent URL is missing.",
-    "lost_in_conversation/11": "Preserve Python function headers and local imports during answer extraction.",
-    "MegaDetector-Classifier/13": "Match crop labels by exact filename across Windows and Unix paths.",
+    "microsoft/SkillOpt/610": "Bound review excerpts for repeated tasks while retaining every source session ID.",
+    "microsoft/essex-toolkit/454": "Keep valid embeddings usable when the provider omits token counts.",
+    "microsoft/ai-agent-evals/88": "Render evaluation reports even when the agent URL is missing.",
+    "microsoft/lost_in_conversation/11": "Preserve Python function headers and local imports during answer extraction.",
+    "microsoft/MegaDetector-Classifier/13": "Match crop labels by exact filename across Windows and Unix paths.",
+    "microsoft/SkillOpt/628": "Use a single deadline for OfficeQA search requests.",
+    "microsoft/SkillOpt/629": "Resume document question answering after a damaged result row.",
+    "microsoft/SkillOpt/630": "Reject duplicate answer labels before shuffling LiveMath choices.",
+    "microsoft/onnxruntime/34968": "Include the upper histogram bin in asymmetric percentile calibration.",
+    "NVlabs/FoundationPose/419": "Scale camera intrinsics per frame without modifying the cached calibration.",
+    "NVlabs/RADIO/194": "Load partial DINOv2 LayerScale checkpoints.",
+    "teslamotors/informed/508": "Allow variable-length arrays as initial values in TypeScript.",
+    "bytedance/Sa2VA/174": "Handle mixed data types and combine SAMTok training losses.",
 }
 
+SEARCH = "is:public is:pr author:mahin1-coder -user:mahin1-coder sort:created-desc"
 QUERY = """
 fragment Entry on PullRequest {
-  url title createdAt state isDraft author { login } repository { visibility }
+  url title createdAt state isDraft author { login } repository { visibility nameWithOwner }
 }
-query {
+query($filter: String!, $after: String) {
   repository(owner: "microsoft", name: "Olive") {
     pullRequest(number: 2834) { ...Entry }
   }
-  open: search(type: ISSUE, first: 7,
-    query: "is:public is:pr org:microsoft author:mahin1-coder is:open sort:created-desc") {
-    nodes { ...Entry }
-  }
-  merged: search(type: ISSUE, first: 7,
-    query: "is:public is:pr org:microsoft author:mahin1-coder is:merged sort:created-desc") {
+  search(type: ISSUE, first: 100, after: $after, query: $filter) {
+    issueCount
+    pageInfo { hasNextPage endCursor }
     nodes { ...Entry }
   }
 }
@@ -35,18 +40,40 @@ query {
 
 
 def fetch():
-    output = subprocess.check_output(
-        ["gh", "api", "graphql", "-f", "query=" + QUERY], timeout=60
-    )
-    response = json.loads(output)
-    if response.get("errors"):
-        raise ValueError("Incomplete GitHub response")
-    return response["data"]
+    data = {}
+    for state in ("open", "merged"):
+        nodes = []
+        cursors = set()
+        args = ["gh", "api", "graphql", "-f", "query=" + QUERY,
+                "-f", f"filter={SEARCH} is:{state}"]
+        after = []
+        while True:
+            response = json.loads(subprocess.check_output(args + after, timeout=60))
+            if response.get("errors"):
+                raise ValueError("Incomplete GitHub response")
+            result = response["data"]
+            data["repository"] = result["repository"]
+            page = result["search"]
+            nodes.extend(page["nodes"])
+            if not page["pageInfo"]["hasNextPage"]:
+                if len(nodes) != page["issueCount"]:
+                    raise ValueError("Incomplete GitHub search")
+                break
+            cursor = page["pageInfo"]["endCursor"]
+            if not cursor or cursor in cursors:
+                raise ValueError("Invalid GitHub cursor")
+            cursors.add(cursor)
+            after = ["-f", "after=" + cursor]
+        data[state] = {"nodes": nodes}
+    return data
 
 
 def status(pr):
-    if pr["repository"]["visibility"] != "PUBLIC" or pr["author"]["login"] != "mahin1-coder":
+    repo = pr["repository"]
+    if repo["visibility"] != "PUBLIC" or (pr["author"] or {}).get("login") != "mahin1-coder":
         raise ValueError("Unexpected PR visibility or author")
+    if not pr["url"].lower().startswith(f"https://github.com/{repo['nameWithOwner']}/pull/".lower()):
+        raise ValueError("PR URL does not match repository")
     if pr["state"] == "OPEN":
         return "Draft" if pr["isDraft"] else "Open"
     return {"MERGED": "Merged", "CLOSED": "Closed"}[pr["state"]]
@@ -61,23 +88,23 @@ def recent(data):
     entries = {}
     for pr in data["open"]["nodes"] + data["merged"]["nodes"]:
         url = pr["url"]
-        match = re.fullmatch(r"https://github\.com/microsoft/([\w.-]+)/pull/(\d+)", url)
+        match = re.fullmatch(r"https://github\.com/([a-zA-Z0-9-]+)/([\w.-]+)/pull/(\d+)", url)
         if not match:
             raise ValueError("Unexpected PR URL")
         label = status(pr)
-        if url.lower() == FEATURED.lower() or label == "Closed":
+        owner, repo, number = match.groups()
+        if owner.lower() == "mahin1-coder" or url.lower() == FEATURED.lower() or label == "Closed":
             continue
-        repo, number = match.groups()
-        description = SUMMARIES.get(f"{repo}/{number}") or plain(pr["title"])
-        row = f"| [{repo} #{number}]({url}) | {description} | {label} |"
-        entries[url.lower()] = (pr["createdAt"], row)
+        description = SUMMARIES.get(f"{owner}/{repo}/{number}") or plain(pr["title"])
+        row = f"| [{owner}/{repo} #{number}]({url}) | {description} | {label} |"
+        entries[url.lower()] = (label == "Merged", pr["createdAt"], row)
     if not entries:
         raise ValueError("No recent PRs returned, keeping the existing profile")
-    rows = sorted(entries.values(), reverse=True)[:LIMIT]
+    rows = sorted(entries.values(), reverse=True)
     return "\n".join([
-        "| Microsoft project | Change | Status |",
+        "| Project | Change | Status |",
         "| --- | --- | --- |",
-        *(row for _, row in rows),
+        *(row for _, _, row in rows),
     ])
 
 
