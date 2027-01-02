@@ -25,9 +25,9 @@ A padded batch exposed a calibration failure when the model switched attention t
 | --- | --- | --- |
 | [microsoft/SkillOpt #610](https://github.com/microsoft/SkillOpt/pull/610) | Bound review excerpts for repeated tasks while retaining every source session ID. | Merged |
 | [teslamotors/informed #508](https://github.com/teslamotors/informed/pull/508) | Allow variable-length arrays as initial values in TypeScript. | Draft |
-| [microsoft/SkillOpt #630](https://github.com/microsoft/SkillOpt/pull/630) | Reject duplicate answer labels before shuffling LiveMath choices. | Draft |
-| [microsoft/SkillOpt #629](https://github.com/microsoft/SkillOpt/pull/629) | Resume document question answering after a damaged result row. | Draft |
-| [microsoft/SkillOpt #628](https://github.com/microsoft/SkillOpt/pull/628) | Use a single deadline for OfficeQA search requests. | Draft |
+| [microsoft/SkillOpt #630](https://github.com/microsoft/SkillOpt/pull/630) | Reject duplicate answer labels before shuffling LiveMath choices. | Open |
+| [microsoft/SkillOpt #629](https://github.com/microsoft/SkillOpt/pull/629) | Resume document question answering after a damaged result row. | Open |
+| [microsoft/SkillOpt #628](https://github.com/microsoft/SkillOpt/pull/628) | Use a single deadline for OfficeQA search requests. | Open |
 | [NVlabs/FoundationPose #419](https://github.com/NVlabs/FoundationPose/pull/419) | Scale camera intrinsics per frame without modifying the cached calibration. | Draft |
 | [NVlabs/RADIO #194](https://github.com/NVlabs/RADIO/pull/194) | Load partial DINOv2 LayerScale checkpoints. | Draft |
 | [microsoft/TransformerCompression #190](https://github.com/microsoft/TransformerCompression/pull/190) | Preserve RMSNorm embeddings during SliceGPT normalization fusion | Open |
